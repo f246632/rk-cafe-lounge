@@ -1,0 +1,72 @@
+{
+  "cafe_name": "RK Cafe & Lounge",
+  "name_discrepancy": "Also listed as 'Akis Cafe & Bar' online",
+  "address": {
+    "primary": "Janusz-Korczak-Straße 15A, 12627 Berlin, Deutschland",
+    "district": "Hellersdorf"
+  },
+  "contact": {
+    "phone": "+49 163 7400548",
+    "phone_verified": "01773121380",
+    "email": ""
+  },
+  "social_media": {
+    "facebook": "https://www.facebook.com/people/Akis-Cafe-Bar/100066783668504/",
+    "instagram": null,
+    "tripadvisor": null
+  },
+  "hours": {
+    "listed": "24 hours",
+    "needs_verification": true
+  },
+  "ratings": {
+    "restaurant_guru": {
+      "rating": 5,
+      "max": 5,
+      "reviews_count": 1,
+      "price_range": "€1-10 per person"
+    }
+  },
+  "reviews": [
+    {
+      "source": "Restaurant Guru",
+      "rating": 5,
+      "text": "Friendly and attentive service",
+      "author": "Anonymous"
+    },
+    {
+      "source": "Customer Feedback",
+      "rating": 5,
+      "text": "Cozy and inviting atmosphere with friendly and attentive staff",
+      "author": "Anonymous"
+    },
+    {
+      "source": "Customer Feedback",
+      "rating": 5,
+      "text": "Diverse drink menu that was met with enthusiasm",
+      "author": "Anonymous"
+    }
+  ],
+  "atmosphere": {
+    "style": "Casual bar/cafe",
+    "ambiance": "Cozy and inviting",
+    "features": [
+      "Welcoming spot for groups",
+      "Relaxed atmosphere",
+      "Free parking in front",
+      "Near U-Bahn station"
+    ]
+  },
+  "offerings": {
+    "beverages": ["Beer", "Wine", "Spirits", "Diverse alcoholic drinks"],
+    "food": "Available (details to be confirmed)",
+    "delivery": false
+  },
+  "unique_selling_points": [
+    "24-hour operation (if verified)",
+    "Diverse drink menu",
+    "Group-friendly atmosphere",
+    "Convenient parking",
+    "Cozy lounge environment"
+  ]
+}
